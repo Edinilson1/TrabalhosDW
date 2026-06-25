@@ -1,0 +1,174 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg, #eaf0ff 0%, #f8fafc 100%);
+    color: #1f2937;
+    min-height: 100vh;
+}
+
+.container {
+    min-height: 100vh;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: linear-gradient(90deg, #172554, #1e3a8a);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 32px;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+}
+
+.main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 110px 20px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.filme {
+    display: grid;
+    grid-template-columns: 120px 1fr 150px;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 20px;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.25s;
+}
+
+.filme:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.12);
+}
+
+.foto {
+    width: 110px;
+    height: 150px;
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.titulo {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.descricao {
+    font-size: 0.9rem;
+    color: #6b7280;
+    line-height: 1.4;
+}
+
+.quantidade {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.valor {
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+.alterar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f1f5f9;
+    padding: 6px 10px;
+    border-radius: 10px;
+}
+
+.q {
+    min-width: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.selecionar {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.bx {
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+.bx:hover {
+    color: #1e3a8a;
+    transform: scale(1.2);
+}
+
+.preco {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 22px;
+    border-radius: 16px;
+    background: #1e3a8a;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    box-shadow: 0 8px 20px rgba(30, 58, 138, 0.3);
+}
+
+.header p:hover {
+    cursor: pointer;
+}
+
+.oculto {
+    display: none;
+}
+
+#interstellar {
+    background-image: url("../assets/interstellar.png");
+}
+
+#capitao {
+    background-image: url("../assets/capitao.jpg");
+}
+
+#tron {
+    background-image: url("../assets/tron.jpg");
+}
+
+#jjk {
+    background-image: url("../assets/jjk.jpg");
+}
+
+#chefao {
+    background-image: url("../assets/chefao.png");
+}

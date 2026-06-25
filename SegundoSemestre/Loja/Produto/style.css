@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    font-family: 'Poppins';
+}
+
+.parterosa{
+    width: 100vw;
+    height: 17vh;
+    background-color: rgb(223, 59, 114);
+    font-size: 20vh;
+    text-align: center;
+    font-family: 'FonteDeAssinatura';
+}
+
+a {
+    text-decoration: none;
+    color: initial;
+}
+
+.div2{
+    display: flex;
+    padding: 15px;
+    height: 83vh;
+    width: 100vw;
+    gap: 20px;
+}
+
+@font-face {
+    font-family: 'FonteDeAssinatura';
+    src: url('../PaginaPrincipal/assets/better_together_3/Better\ Together.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('../PaginaPrincipal/assets/Poppins/Poppins-Medium.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+img{
+    height: 70vh;
+    width:30vw;
+    padding: 10px;
+}
+
+.cortado{
+    text-decoration: line-through;
+    color: gray;
+}
+
+.sublinhado {
+    text-decoration: underline;
+}
+
+.informacoes {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+}
+
+.rosa {
+    color: rgb(199, 8, 126);
+    padding-top: 1vh;
+}
+
+.comprar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    width: 12vw;
+    height: 8vh;
+    background-color: rgb(216, 23, 158);
+    cursor: pointer;
+}
+
+.caixa1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.caixa2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.estrela {
+    width: 30vw;
+    height: 15vh;
+}
+
+.caixaessencias {
+    width: 30vw;
+}
+
+.perfume {
+    width: 60vw;
+}
